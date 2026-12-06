@@ -64,11 +64,21 @@ Drop into GitHub Actions (see [`.github/workflows/csv-guard.yml`](.github/workfl
 
 ---
 
-## Need Production Templates or Custom Data QA?
+## $95 · 48-Hour Done-for-You CSV/Excel QA Deployment (Fixed Scope)
 
-- **Try Live Browser Validator (Free)**: https://wuge-xu.github.io/csv-guard.html
-- **CSV Export Guard Pro Kit — 3 Production Recipes + CI Gate ($15)**: https://chatterbox457.gumroad.com/l/zdpif
-- **Python Automation & Data QA Pro Starter Kit ($19)**: https://chatterbox457.gumroad.com/l/yuapxa
-- **Complete 4-Kit AI & Python Engineering Bundle ($49 — Save $38)**: https://chatterbox457.gumroad.com/l/jcahyn
-- **Hire Me for Custom Data QA & Pipeline Auditing on Fiverr (From $90)**: https://www.fiverr.com/s/YLe6roa
-- **Support Open-Source Tooling on Ko-fi**: https://ko-fi.com/wugexu
+Need this validator wired directly into your daily CSV/ERP/BI export pipeline without spending engineering hours?
+
+| Stage | What Changes |
+|---|---|
+| **Before** | Silent UTF-8 BOM bytes (`0xEF 0xBB 0xBF`), dropped columns, duplicate primary keys, or sudden 40% row drops slip into production imports. |
+| **After (48h Delivery)** | Deterministic Python CLI + GitHub Actions / cron gate + custom baseline & schema ruleset outputting privacy-safe JSON reports. |
+
+**Fixed Deliverables**:
+- Custom schema/key/BOM configuration & CI workflow tailored to your anonymized sample
+- 100% passing `pytest` verification suite
+- **1 explicit acceptance benchmark** (reproducing defects on your sample and passing clean exports) + **1 free revision**
+
+- **Order / Inquire ($95 Fixed Scope, 48h)**: https://www.fiverr.com/s/yedxPre
+- **Ko-fi Shop / Direct PayPal Checkout (0% Fee · $15 Pro Kit / $49 4-Kit Bundle)**: https://ko-fi.com/wugexu/shop
+- **Gumroad Self-Serve Kits**: [CSV Export Guard Pro Kit ($15)](https://chatterbox457.gumroad.com/l/zdpif) · [Complete 4-Kit Bundle ($49 · Save $38)](https://chatterbox457.gumroad.com/l/jcahyn)
+- **Live Browser Validator (Zero Uploads)**: https://wuge-xu.github.io/csv-guard.html
