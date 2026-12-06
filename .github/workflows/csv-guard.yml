@@ -19,7 +19,7 @@ jobs:
       - name: Run unit tests
         run: |
           pip install pytest
-          pytest -q
+          python -m pytest -q
       - name: Gate clean export (expect exit 0)
         run: |
           python -m csv_export_guard examples/clean_export.csv --baseline examples/clean_baseline.csv --key-col order_id
