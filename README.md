@@ -67,6 +67,7 @@ Drop into GitHub Actions (see [`.github/workflows/csv-guard.yml`](.github/workfl
 ## Need Production Templates or Custom Data QA?
 
 - **Try Live Browser Validator (Free)**: https://wuge-xu.github.io/csv-guard.html
+- **CSV Export Guard Pro Kit — 3 Production Recipes + CI Gate ($15)**: https://chatterbox457.gumroad.com/l/zdpif
 - **Python Automation & Data QA Pro Starter Kit ($19)**: https://chatterbox457.gumroad.com/l/yuapxa
 - **Complete 4-Kit AI & Python Engineering Bundle ($49 — Save $38)**: https://chatterbox457.gumroad.com/l/jcahyn
 - **Hire Me for Custom Data QA & Pipeline Auditing on Fiverr (From $90)**: https://www.fiverr.com/s/YLe6roa
