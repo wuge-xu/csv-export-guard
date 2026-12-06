@@ -1,0 +1,32 @@
+name: CSV Export Guard CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run unit tests
+        run: |
+          pip install pytest
+          pytest -q
+      - name: Gate clean export (expect exit 0)
+        run: |
+          python -m csv_export_guard examples/clean_export.csv --baseline examples/clean_baseline.csv --key-col order_id
+      - name: Gate broken export (expect exit 1)
+        run: |
+          set +e
+          python -m csv_export_guard examples/broken_export.csv --baseline examples/clean_baseline.csv --key-col order_id
+          rc=$?
+          echo "Broken export exit code: $rc"
+          test "$rc" -eq 1

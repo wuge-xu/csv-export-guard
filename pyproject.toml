@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-export-guard"
+version = "1.0.0"
+description = "Zero-dependency CSV export QA & regression gate for CI/CD pipelines"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Wuge Xu"}]
+keywords = ["csv", "data-quality", "qa", "ci-cd", "etl", "validation"]
+
+[project.scripts]
+csv-export-guard = "csv_export_guard.cli:main"
